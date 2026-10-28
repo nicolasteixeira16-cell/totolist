@@ -177,7 +177,7 @@ function updateStats(todos) {
 function loadStats() {
 
   // Envoie une requête GET au serveur.
-  fetch("http://localhost:3000/todos")
+  fetch("https://todolist-nu-two-35.vercel.app/todos")
 
     // Attend la réponse.
     .then(response =>
